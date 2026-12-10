@@ -1,0 +1,51 @@
+# Android Studio
+.idea/
+*.iml
+.gradle/
+.kotlin/
+local.properties
+
+# Build files
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Signing keys and credentials
+*.jks
+*.keystore
+keystore.properties
+.env
+.env.*
+!.env.example
+secrets.properties
+
+# Python server
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Local databases
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Video recordings
+*.mp4
+*.webm
+*.mov
